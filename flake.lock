@@ -468,11 +468,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1790190268,
-        "narHash": "sha256-kObt0MLJZYASWM1vexZTPaIeFaU2XpT9sHUSdClRz2Y=",
+        "lastModified": 1796113644,
+        "narHash": "sha256-jQ6Ce7MrNb+I0LYq+gI2mClO/cUbBYHyGERs30gAa9M=",
         "owner": "agavra",
         "repo": "tuicr",
-        "rev": "9175dc95b97a0a7dd290d43d38385745a7fb7d40",
+        "rev": "127d33c946ffacabfd27e304788d00d4c20d5a33",
         "type": "github"
       },
       "original": {

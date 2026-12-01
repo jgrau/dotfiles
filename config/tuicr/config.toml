@@ -1,2 +1,5 @@
 theme = "catppuccin-mocha"
 q_quits = true
+
+# Send yanks to the Rex client instead of the remote Mac's pasteboard.
+clipboard = ["osc52"]
